@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "X Translator Toggle",
+  "version": "1.0.0",
+  "description": "Alt+T でX.comの「翻訳を表示」をトグルする拡張機能",
+
+  "permissions": [],
+
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
